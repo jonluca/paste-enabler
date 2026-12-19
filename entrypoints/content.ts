@@ -87,9 +87,15 @@ class InteractionEnabler {
   }
 
   private applyElementFeatures(element: Element): void {
-    if (element.hasAttribute("autocomplete"))
+    if (
+      element.hasAttribute("autocomplete") &&
+      element.getAttribute("autocomplete") !== "on"
+    )
       element.setAttribute("autocomplete", "on")
-    if (element.hasAttribute("draggable"))
+    if (
+      element.hasAttribute("draggable") &&
+      element.getAttribute("draggable") !== "auto"
+    )
       element.setAttribute("draggable", "auto")
     for (const blocker of INLINE_BLOCKERS) element.removeAttribute(blocker)
 
