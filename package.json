@@ -1,6 +1,6 @@
 {
   "name": "paste-enabler",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -19,19 +19,27 @@
     "lint:firefox": "web-ext lint --source-dir .output/firefox-mv3"
   },
   "devDependencies": {
-    "@types/chrome": "0.2.5",
-    "oxfmt": "0.61.0",
-    "typescript": "7.0.2",
-    "web-ext": "10.5.0",
-    "wxt": "0.21.3"
+    "@types/chrome": "0.3.10",
+    "oxfmt": "0.84.0",
+    "typescript": "7.1.2",
+    "web-ext": "10.10.0",
+    "wxt": "0.21.5"
   },
-  "packageManager": "npm@12.0.1",
+  "packageManager": "npm@12.2.3",
   "overrides": {
-    "adm-zip": "0.6.0",
-    "esbuild": "0.28.1",
-    "next": "16.2.12",
-    "postcss": "8.5.25",
-    "sharp": "0.35.3",
-    "shell-quote": "1.10.0"
+    "adm-zip": "0.6.1",
+    "css-what": "8.1.0",
+    "esbuild": "0.28.2",
+    "linkedom": {
+      "htmlparser2": "12.0.0"
+    },
+    "multimatch": {
+      "minimatch": "11.0.22"
+    },
+    "next": "16.5.3",
+    "parse5": "8.1.1",
+    "postcss": "8.5.35",
+    "sharp": "0.35.6",
+    "shell-quote": "1.12.0"
   }
 }
