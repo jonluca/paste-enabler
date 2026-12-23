@@ -1,12 +1,12 @@
 # Paste enabler Privacy Policy
 
-Last updated: August 3, 2026
+Last updated: December 23, 2026
 
 Paste enabler is a browser extension developed by JonLuca DeCaro. It restores common browser interactions on sites that try to disable pasting, copying, text selection, context menus, or standard input behavior.
 
 ## Data handling
 
-The extension runs locally on webpages to remove restrictive event handlers and element attributes. It does not read, record, store, or transmit clipboard contents, keystrokes, passwords, form-field values, selected text, submitted data, page content, or browsing history.
+The extension runs locally on webpages and embedded forms. It checks keyboard shortcuts in editable fields so sites cannot block paste. It does not record, store, or transmit keystrokes. It does not read, record, store, or transmit clipboard contents, passwords, form-field values, selected text, submitted data, page content, or browsing history.
 
 ## Settings storage
 

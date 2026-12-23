@@ -1,6 +1,6 @@
 {
   "name": "paste-enabler",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,11 +16,13 @@
     "build:safari": "wxt build -b safari --mv3",
     "zip": "wxt zip -b chrome --mv3",
     "zip:firefox": "wxt zip -b firefox --mv3",
-    "lint:firefox": "web-ext lint --source-dir .output/firefox-mv3"
+    "lint:firefox": "web-ext lint --source-dir .output/firefox-mv3",
+    "test": "npm run build:chrome && node --test tests/*.test.mjs"
   },
   "devDependencies": {
     "@types/chrome": "0.3.10",
     "oxfmt": "0.84.0",
+    "playwright": "1.66.1",
     "typescript": "7.1.2",
     "web-ext": "10.10.0",
     "wxt": "0.21.5"

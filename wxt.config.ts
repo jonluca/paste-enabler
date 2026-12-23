@@ -7,7 +7,7 @@ export default defineConfig({
     name: "Paste enabler",
     description:
       "Re-enable paste, copy, selection, context menus, and common input features on restrictive sites.",
-    version: "1.2.0",
+    version: "1.2.1",
     homepage_url: "https://github.com/jonluca/PasteEnabler",
     permissions: ["storage"],
     action: {
